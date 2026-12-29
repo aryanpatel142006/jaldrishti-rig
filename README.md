@@ -15,7 +15,7 @@
 <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT license">
 </p>
 
-<img src="docs/images/preview.gif" width="80%" alt="Water rises in the tray and the reading goes from Dry to Wheel-deep">
+<p><img src="docs/images/preview.gif" width="80%" alt="Water rises in the tray and the reading goes from Dry to Wheel-deep"></p>
 
 <sub>
 <a href="#what-it-does">What it does</a> &nbsp;·&nbsp;
